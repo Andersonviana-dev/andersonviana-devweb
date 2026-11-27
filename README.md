@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="https://github.com/andersonviana-devwev">
+<a href="https://github.com/andersonviana-devweb">
 <img src="https://img.shields.io/github/followers/SEU_USUARIO?style=for-the-badge&logo=github&color=00C2FF"/>
 </a>
 
