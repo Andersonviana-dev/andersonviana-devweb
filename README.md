@@ -16,8 +16,7 @@
 <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 <a href="https://instagram.com/tem.que.ta.vendoo">
-<img src="https://img.shields.io/badge/Instagram-tem.que.ta.vendoo
--E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 </div>
