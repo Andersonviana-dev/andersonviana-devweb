@@ -1,0 +1,21 @@
+Como adicionar as fotos reais dos produtos
+-------------------------------------------
+
+1. Coloque o arquivo da foto dentro desta pasta
+   (assets/images/products/), de preferência já otimizado
+   (JPG ou WEBP, poucas centenas de KB).
+
+2. Nomeie o arquivo com o SKU do produto, por exemplo:
+   PED001.jpg, PIS005.jpg, PIS006.webp
+
+3. Abra js/produtos.js e preencha o campo "imagem" do produto
+   correspondente com o nome do arquivo, por exemplo:
+
+     imagem: "PED001.jpg"
+
+4. Pronto — a página já troca automaticamente o aviso
+   "Foto em atualização" pela foto real.
+
+Se o campo "imagem" ficar vazio (""), o site mostra o aviso
+"Foto em atualização" no lugar da foto, para deixar claro que
+aquela imagem ainda não é real.
