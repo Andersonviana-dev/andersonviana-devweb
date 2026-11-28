@@ -1,43 +1,43 @@
 
 <div align="center">
 
-
-<img src="banner.svg" width="100%" alt="DESENVO.WEB Banner"/>
+<img src="banner.svg" width="100%" alt="Banner DESENVO.WEB"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Web+Developer;Building+my+future+with+code;Learning+%7C+Creating+%7C+Evolving"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Bem-vindo+ao+meu+GitHub!;Desenvolvedor+Web+em+evolução;Aprendendo+e+criando+projetos;Nunca+pare+de+evoluir!"/>
 
 <br/>
 
 <a href="https://github.com/Andersonviana-dev">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://instagram.com/desenvo.web">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Meu_Perfil-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=Andersonviana-dev&style=for-the-badge&color=blueviolet"/>
+<a href="https://instagram.com/desenvo.web">
+<img src="https://img.shields.io/badge/Instagram-Meu_Perfil-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=Andersonviana-dev&style=for-the-badge&color=blueviolet&label=VISITAS+AO+PERFIL"/>
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME | SOBRE MIM
+## 👨‍💻 SOBRE MIM
 
 Olá! Sou Anderson Santos, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor Web em evolução.
 
 Estou construindo minha jornada na tecnologia, desenvolvendo projetos, aprendendo novas ferramentas e transformando ideias em soluções digitais.
 
-- 💻 Foco em desenvolvimento Web e Front-end
+- 💻 Focado em desenvolvimento Web e Front-end
 - 🚀 Criando projetos e aplicações
 - 📚 Estudando programação continuamente
 - 🎯 Construindo meu portfólio profissional
-- 🌎 Compartilhando minha evolução
+- 🌎 Compartilhando minha evolução na tecnologia
 
 ---
 
-## ⚡ TECHNOLOGIES | TECNOLOGIAS
+## ⚡ TECNOLOGIAS E FERRAMENTAS
 
 <div align="center">
 
@@ -47,59 +47,60 @@ Estou construindo minha jornada na tecnologia, desenvolvendo projetos, aprendend
 
 ---
 
-## 📊 GITHUB STATISTICS
+## 📊 ESTATÍSTICAS DO GITHUB
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Andersonviana-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Andersonviana-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=pt-br"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andersonviana-dev&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andersonviana-dev&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br"/>
 
 </div>
 
 ---
 
-## 🔥 CONTRIBUTION STREAK
+## 🔥 SEQUÊNCIA DE CONTRIBUIÇÕES
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Andersonviana-dev&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Andersonviana-dev&theme=tokyonight&hide_border=true&locale=pt_BR" width="75%"/>
 
 </div>
 
 ---
 
-## 🏆 GITHUB TROPHIES
+## 🏆 TROFÉUS DO GITHUB
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Andersonviana-dev&theme=tokyonight&no-frame=true&no-bg=true&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Andersonviana-dev&theme=tokyonight&no-frame=true&no-bg=true&column=4&locale=pt-BR" width="100%"/>
 
 </div>
 
 ---
 
-## 📈 CONTRIBUTION GRAPH
+## 📈 GRÁFICO DE CONTRIBUIÇÕES
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Andersonviana-dev&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Andersonviana-dev&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
 ---
 
-## 🎯 MY GOALS
+## 🎯 MEUS OBJETIVOS
 
-- [x] Começar minha jornada na programação
+- [x] Iniciar minha jornada na programação
 - [x] Criar meu perfil profissional no GitHub
 - [ ] Desenvolver projetos cada vez melhores
 - [ ] Construir um portfólio profissional
+- [ ] Aprender novas tecnologias
 - [ ] Evoluir como desenvolvedor Full Stack
 
 ---
 
-## 🌐 CONNECT WITH ME
+## 🌐 CONECTE-SE COMIGO
 
 <div align="center">
 
@@ -107,7 +108,7 @@ Estou construindo minha jornada na tecnologia, desenvolvendo projetos, aprendend
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://instagram.com/SEU_INSTAGRAM">
+<a href="https://instagram.com/desenvo.web">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
@@ -119,7 +120,7 @@ Estou construindo minha jornada na tecnologia, desenvolvendo projetos, aprendend
 
 ### 💡 "Grandes resultados são construídos com pequenos passos todos os dias."
 
-**CODE • CREATE • EVOLVE**
+**CODIFICAR • APRENDER • CRIAR • EVOLUIR**
 
 ⭐ Obrigado por visitar meu perfil!
 
